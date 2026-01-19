@@ -1,0 +1,2 @@
+# xclips-x
+Capcut link
